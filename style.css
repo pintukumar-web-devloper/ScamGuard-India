@@ -158,3 +158,5 @@ body[data-topic="ai-voice-clone-and-family-emergency-scams"] .guide-kicker{backg
 body[data-topic="ai-voice-clone-and-family-emergency-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7681287/pexels-photo-7681287.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
 body[data-topic="online-relationship-investment-grooming-scams"] .guide-kicker{background:#a64e7818;color:#a64e78}
 body[data-topic="online-relationship-investment-grooming-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
+
+.library-scope{max-width:800px;color:#718099;font-size:13px;line-height:1.7;margin:10px 0 18px}.hero-photo-caption small{display:block;margin-top:8px;font-size:10px;color:#dbe5f7}.hero-photo-caption small a{color:#fff;text-decoration:underline}.library-search:focus-within{border-color:#7b9aec;box-shadow:0 0 0 3px #2858d817}
