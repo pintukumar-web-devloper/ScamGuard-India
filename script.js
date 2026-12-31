@@ -8,7 +8,10 @@ if(/urgent|immediately|turant|account.{0,15}block|blocked today|24 hours|last ch
 if(/otp|upi pin|pin enter|password|cvv|share.{0,15}(code|otp)|enter.{0,15}(pin|otp)|verify.{0,15}account/.test(t))add(30,'Requests sensitive authentication details or a secret code.');
 if(/processing fee|registration fee|pay rs|pay ₹|advance payment|send money|collect request|refund.{0,30}(pin|approve)|receive.{0,20}(refund|money)/.test(t))add(25,'Mentions an upfront payment or a risky payment approval.');
 if(/bit\.ly|tinyurl|t\.co|\.xyz\b|\.top\b|\.click\b|\.support\b|\.info\b/.test(t))add(25,'Contains a shortened or unusual-looking link pattern. This alone does not prove a link is malicious.');
-if(/lottery|you have won|guaranteed income|daily rs|earn rs|work from home|prize won|free gift/.test(t))add(20,'Promises unusually high earnings, prizes or rewards.');
+if(/lottery|you have won|guaranteed income|daily rs|earn rs|work from home|prize won|free gift|double your money|guaranteed return|risk.?free profit|trading signal|crypto profit/.test(t))add(20,'Promises unusually high earnings, prizes, investment returns or rewards.');
+if(/digital arrest|under arrest|police.{0,20}(case|verification)|cbi|enforcement directorate|customs.{0,20}(parcel|fine)|sim.{0,20}(blocked|suspended)/.test(t))add(25,'Uses authority, legal threats or service-suspension claims to create fear. Verify through official channels.');
+if(/anydesk|teamviewer|remote access|screen.?share|install.{0,20}(apk|application)|download.{0,20}apk/.test(t))add(30,'Requests remote device access or an app download. Do not follow instructions from an unknown contact.');
+if(/withdrawal fee|unlock.{0,20}(earning|profit|balance)|pay.{0,20}(to withdraw|to release)/.test(t))add(20,'Requests extra money to release earnings, funds or a supposed refund.');
 if(/http:\/\//.test(t))add(10,'Uses an unencrypted HTTP link.');
 if(flags.length===0){score=8;flags.push('No strong warning phrase was detected by these basic rules.');}
 score=Math.min(100,score);const level=score>=61?'High':score>=31?'Medium':'Low';return{score,level,flags}}
