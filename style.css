@@ -210,3 +210,20 @@ body[data-topic="online-relationship-investment-grooming-scams"] .page-hero{back
  .hero-copy h1{font-size:42px}.hero-lead{font-size:15px}
  .bottom-ad-space{padding:10px 12px 18px}.bottom-ad-placeholder{min-height:70px}
 }
+
+
+/* Persistent top brand banner */
+.sg-sticky-banner{position:sticky;top:0;z-index:60;min-height:46px;padding:7px clamp(14px,3vw,34px);display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,26px);background:linear-gradient(105deg,#09142b,#172e5b 55%,#0d1b38);color:#fff;border-bottom:1px solid rgba(255,255,255,.13);box-shadow:0 5px 18px rgba(5,15,35,.18)}
+.sg-banner-brand{font:900 13px 'Plus Jakarta Sans',sans-serif;letter-spacing:.7px;white-space:nowrap;color:#fff}
+.sg-banner-brand b{color:#9db7ff}
+.sg-banner-tagline{font:600 11px 'DM Sans',sans-serif;color:#d2dcf2;letter-spacing:.2px;text-align:center}
+.sg-banner-download{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;border-radius:999px;background:#fff;color:#1743ad;font:800 10px 'DM Sans',sans-serif;white-space:nowrap;box-shadow:0 4px 12px #0002}
+.sg-banner-download:hover{background:#eaf0ff}
+.topbar{top:46px!important}
+@media(max-width:520px){
+ .sg-sticky-banner{min-height:48px;padding:6px 8px;gap:7px;justify-content:space-between}
+ .sg-banner-brand{font-size:10px;letter-spacing:0}
+ .sg-banner-tagline{font-size:9px;line-height:1.2;max-width:112px}
+ .sg-banner-download{font-size:9px;padding:7px 9px}
+ .topbar{top:48px!important}
+}
