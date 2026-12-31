@@ -135,41 +135,20 @@ document.querySelectorAll('footer.footer').forEach(footer=>{
 });
 
 
-/* SCAMGUARD PWA INSTALL */
-let scamGuardInstallPrompt=null;
+/* DIRECT ANDROID APK DOWNLOAD — the anchor points to the confirmed GitHub Release asset. */
 const topInner=document.querySelector('.top-inner');
 if(topInner){
- let installButton=document.getElementById('installAppBtn');
- if(!installButton){
-  const oldCta=topInner.querySelector('.nav-cta');
-  installButton=document.createElement('button');
-  installButton.id='installAppBtn';
-  installButton.className='nav-cta install-app-btn';
-  installButton.type='button';
-  installButton.textContent='Install App ↓';
-  if(oldCta)oldCta.replaceWith(installButton);
-  else topInner.appendChild(installButton);
+ const oldCta=topInner.querySelector('.nav-cta');
+ if(oldCta){
+  const downloadLink=document.createElement('a');
+  downloadLink.id='downloadApkBtn';
+  downloadLink.className='nav-cta install-app-btn';
+  downloadLink.href='https://github.com/pintukumar-web-devloper/ScamGuard-India/releases/download/scamguard-v1.0.0-beta.1/app-debug.apk';
+  downloadLink.setAttribute('download','ScamGuard-India-beta.apk');
+  downloadLink.setAttribute('aria-label','Download ScamGuard India Android APK');
+  downloadLink.textContent='Download APK ↓';
+  oldCta.replaceWith(downloadLink);
  }
- installButton.addEventListener('click',async()=>{
-  if(scamGuardInstallPrompt){
-   scamGuardInstallPrompt.prompt();
-   const choice=await scamGuardInstallPrompt.userChoice;
-   if(choice?.outcome==='accepted')installButton.textContent='Installing…';
-   scamGuardInstallPrompt=null;
-  }else{
-   alert('To install ScamGuard India on Android: open this website in Chrome, tap the three-dot menu, then choose “Install app” or “Add to Home screen” if available.');
-  }
- });
- window.addEventListener('beforeinstallprompt',event=>{
-  event.preventDefault();
-  scamGuardInstallPrompt=event;
-  installButton.textContent='Install App ↓';
-  installButton.classList.add('install-ready');
- });
- window.addEventListener('appinstalled',()=>{
-  installButton.textContent='App Installed ✓';
-  installButton.disabled=true;
- });
 }
 if('serviceWorker' in navigator){
  window.addEventListener('load',()=>{
