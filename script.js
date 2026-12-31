@@ -135,6 +135,16 @@ document.querySelectorAll('footer.footer').forEach(footer=>{
 });
 
 
+/* GLOBAL STICKY BRAND BANNER — shown above the site header on every page. */
+const siteHeader=document.querySelector('.topbar');
+if(siteHeader && !document.getElementById('scamGuardStickyBanner')){
+ const banner=document.createElement('div');
+ banner.id='scamGuardStickyBanner';
+ banner.className='sg-sticky-banner';
+ banner.innerHTML='<a class="sg-banner-brand" href="/ScamGuard-India/" aria-label="ScamGuard India home">SCAMGUARD <b>INDIA</b></a><span class="sg-banner-tagline">Pause. Check. Stay Protected.</span><a class="sg-banner-download" href="https://github.com/pintukumar-web-devloper/ScamGuard-India/releases/download/scamguard-v1.0.0-beta.1/app-debug.apk" download="ScamGuard-India-beta.apk">Download APK ↓</a>';
+ siteHeader.parentNode.insertBefore(banner,siteHeader);
+}
+
 /* DIRECT ANDROID APK DOWNLOAD — the anchor points to the confirmed GitHub Release asset. */
 const topInner=document.querySelector('.top-inner');
 if(topInner){
