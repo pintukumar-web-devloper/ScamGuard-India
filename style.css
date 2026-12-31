@@ -148,3 +148,13 @@ body[data-topic="fake-customer-care-and-helpline-scams"] .guide-kicker{backgroun
 body[data-topic="fake-customer-care-and-helpline-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7681287/pexels-photo-7681287.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
 body[data-topic="identity-document-aadhaar-pan-misuse"] .guide-kicker{background:#6e62a718;color:#6e62a7}
 body[data-topic="identity-document-aadhaar-pan-misuse"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/6969933/pexels-photo-6969933.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
+
+
+body[data-topic="sim-swap-and-mobile-number-takeover-scams"] .guide-kicker{background:#397aaf18;color:#397aaf}
+body[data-topic="sim-swap-and-mobile-number-takeover-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7534800/pexels-photo-7534800.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
+body[data-topic="fake-shopping-website-and-marketplace-scams"] .guide-kicker{background:#c46b2518;color:#c46b25}
+body[data-topic="fake-shopping-website-and-marketplace-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/29502365/pexels-photo-29502365.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
+body[data-topic="ai-voice-clone-and-family-emergency-scams"] .guide-kicker{background:#a45b4218;color:#a45b42}
+body[data-topic="ai-voice-clone-and-family-emergency-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7681287/pexels-photo-7681287.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
+body[data-topic="online-relationship-investment-grooming-scams"] .guide-kicker{background:#a64e7818;color:#a64e78}
+body[data-topic="online-relationship-investment-grooming-scams"] .page-hero{background-image:linear-gradient(90deg,rgba(8,19,39,.94),rgba(8,19,39,.58)),url('https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=1800');background-size:cover;background-position:center}
