@@ -1,6 +1,7 @@
 name: Build ScamGuard India APK
 
 on:
+  push:
   workflow_dispatch:
 
 permissions:
