@@ -122,3 +122,14 @@ if(guideSearch){
   guideSearch.addEventListener('input',filterGuides);
   filterGuides();
 }
+
+
+/* Add one quiet ad area at the bottom of every page, immediately before the footer. */
+document.querySelectorAll('footer.footer').forEach(footer=>{
+  if(footer.previousElementSibling?.classList.contains('bottom-ad-space')) return;
+  const area=document.createElement('section');
+  area.className='bottom-ad-space';
+  area.setAttribute('aria-label','Advertisement space');
+  area.innerHTML='<div class="bottom-ad-inner"><span>ADVERTISEMENT</span><div class="bottom-ad-placeholder">Advertisement space</div></div>';
+  footer.before(area);
+});
