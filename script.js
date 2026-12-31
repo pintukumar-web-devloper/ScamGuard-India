@@ -165,3 +165,9 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.register('/ScamGuard-India/sw.js').catch(()=>{});
  });
 }
+
+
+/* Hide APK download promotions inside the Android app only. Keep them visible on the public website. */
+if(navigator.userAgent.includes('ScamGuardAndroidApp')){
+  document.querySelectorAll('.sg-banner-download, #downloadApkBtn, .apk-hero-download, a[href*="app-debug.apk"]').forEach(el=>el.remove());
+}
