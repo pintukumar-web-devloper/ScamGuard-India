@@ -102,3 +102,23 @@ function showResult(){
   result.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 checkBtn?.addEventListener('click',showResult);
+
+
+/* Search and filter the Scam Library */
+const guideSearch=document.getElementById('guideSearch');
+if(guideSearch){
+  const cards=[...document.querySelectorAll('[data-guide-card]')];
+  const count=document.getElementById('guideCount');
+  const filterGuides=()=>{
+    const q=guideSearch.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(card=>{
+      const match=card.textContent.toLowerCase().includes(q);
+      card.hidden=!match;
+      if(match)visible++;
+    });
+    if(count)count.textContent='Showing '+visible+' of '+cards.length+' guides';
+  };
+  guideSearch.addEventListener('input',filterGuides);
+  filterGuides();
+}
