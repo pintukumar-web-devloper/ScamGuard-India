@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://pintukumar-web-devloper.github.io/ScamGuard-India/sitemap.xml
